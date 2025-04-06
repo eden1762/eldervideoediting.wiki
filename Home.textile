@@ -19,16 +19,17 @@ UIUX設計
    給回饋
    Now maybe better
    找得到
-   找得容易
-   找得體驗好
-   手機
-   收合
-   至少好找
-   看得到卡片頭
-   Case by case
-   Mobile first
-   不要手機一個樣子或電腦一個樣字 兒式改變排列方式
-   Hugging face
+bq. 找得容易
+bq. 找得體驗好
+bq. 手機
+bq. 收合
+bq. 至少好找
+bq. 看得到卡片頭
+bq. Case by case
+bq. Mobile first
+bq. 不要手機一個樣子或電腦一個樣字 兒式改變排列方式
+bq. Hugging face
+成果
 
 
 
