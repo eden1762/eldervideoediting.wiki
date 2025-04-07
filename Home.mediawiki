@@ -3,14 +3,14 @@ Welcome to the eldervideoediting wiki!
 ==使用者研究==
 
 流程梳理
-[[UIUX設計]]
+==UIUX設計==
 
-[[設計目標]]
+==設計目標==
 瀑布式開發
 敏捷式開發
 > 研究
 > 設計
-[[易用式測試]]
+==易用式測試==
 > 比較
 開發
 易用式測試。比較
@@ -29,7 +29,7 @@ Now maybe better
 > Mobile first
 不要手機一個樣子或電腦一個樣字 兒式改變排列方式
 Hugging face
-[[成果]]
+==成果==
 
 
 
